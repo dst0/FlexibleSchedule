@@ -41,6 +41,12 @@ dependencies {
     androidTestImplementation 'androidx.test.espresso:espresso-core:3.7.0'
 }
 
-dependencyLocking {
-    lockAllConfigurations()
+// Lock (and audit in CI) the dependencies that ship in or are used to test the app. The AGP build-tool
+// classpaths (lint, aapt, signing, ...) are not part of the app and are excluded on purpose.
+def auditedConfigurations = ['debugRuntimeClasspath', 'releaseRuntimeClasspath',
+                             'debugUnitTestRuntimeClasspath', 'debugAndroidTestRuntimeClasspath']
+configurations.configureEach { configuration ->
+    if (configuration.name in auditedConfigurations) {
+        configuration.resolutionStrategy.activateDependencyLocking()
+    }
 }

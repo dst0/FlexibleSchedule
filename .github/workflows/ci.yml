@@ -36,7 +36,7 @@ jobs:
           distribution: temurin
           java-version: '21'
       - uses: gradle/actions/setup-gradle@v6
-      - name: Write dependency lock files for all configurations
+      - name: Write dependency lock files (app runtime and test classpaths)
         run: ./gradlew --no-daemon :app:dependencies --write-locks
       - name: Trivy scan of the locked dependency tree (fails on any known vulnerability)
         uses: aquasecurity/trivy-action@v0.36.0
