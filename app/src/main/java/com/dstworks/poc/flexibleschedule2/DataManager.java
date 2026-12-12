@@ -1,7 +1,7 @@
 package com.dstworks.poc.flexibleschedule2;
 
 import android.content.Context;
-import android.support.design.widget.Snackbar;
+import com.google.android.material.snackbar.Snackbar;
 
 import java.io.BufferedReader;
 import java.io.FileInputStream;

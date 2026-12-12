@@ -1,8 +1,8 @@
 package com.dstworks.poc.flexibleschedule2;
 
 import android.app.PendingIntent;
-import android.support.annotation.NonNull;
-import android.support.constraint.ConstraintLayout;
+import androidx.annotation.NonNull;
+import androidx.constraintlayout.widget.ConstraintLayout;
 import android.widget.TextView;
 
 import java.text.SimpleDateFormat;
