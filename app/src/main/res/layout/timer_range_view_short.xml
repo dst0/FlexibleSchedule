@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
@@ -63,7 +63,7 @@
         app:layout_constraintBottom_toBottomOf="@+id/ssWrapper"
         app:layout_constraintEnd_toStartOf="@+id/cancelBtn" />
 
-    <android.support.design.widget.FloatingActionButton
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
         android:id="@+id/cancelBtn"
         android:layout_width="wrap_content"
         android:layout_height="36dp"
@@ -80,7 +80,7 @@
         app:srcCompat="@android:drawable/ic_media_pause"
         tools:backgroundTintMode="src_atop" />
 
-    <android.support.design.widget.FloatingActionButton
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
         android:id="@+id/completeBtn"
         android:layout_width="wrap_content"
         android:layout_height="36dp"
@@ -97,7 +97,7 @@
         app:srcCompat="@android:drawable/ic_media_next"
         tools:backgroundTintMode="src_atop" />
 
-    <android.support.design.widget.FloatingActionButton
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
         android:id="@+id/menuBtn"
         android:layout_width="wrap_content"
         android:layout_height="36dp"
@@ -116,7 +116,7 @@
         app:srcCompat="@drawable/menu"
         tools:backgroundTintMode="src_atop" />
 
-    <android.support.constraint.ConstraintLayout
+    <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/menuWrapper"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -128,7 +128,7 @@
         app:layout_constraintStart_toEndOf="@+id/completeBtn"
         app:layout_constraintTop_toBottomOf="@+id/ssWrapper">
 
-        <android.support.design.widget.FloatingActionButton
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
             android:id="@+id/editBtn"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -147,7 +147,7 @@
             app:rippleColor="@color/green"
             app:srcCompat="@android:drawable/ic_menu_edit" />
 
-        <android.support.design.widget.FloatingActionButton
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
             android:id="@+id/makeCurrentBtn"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -166,7 +166,7 @@
             app:rippleColor="@color/green"
             app:srcCompat="@android:drawable/ic_media_next" />
 
-        <android.support.design.widget.FloatingActionButton
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
             android:id="@+id/downBtn"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -184,7 +184,7 @@
             app:layout_constraintVertical_bias="0.0"
             app:srcCompat="@android:drawable/arrow_down_float" />
 
-        <android.support.design.widget.FloatingActionButton
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
             android:id="@+id/upBtn"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -204,7 +204,7 @@
             app:srcCompat="@android:drawable/arrow_up_float" />
 
 
-        <android.support.design.widget.FloatingActionButton
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
             android:id="@+id/delBtn"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -223,20 +223,20 @@
             app:srcCompat="@android:drawable/ic_menu_delete"
             tools:backgroundTintMode="src_atop" />
 
-        <android.support.constraint.Guideline
+        <androidx.constraintlayout.widget.Guideline
             android:id="@+id/guideline2"
             android:layout_width="0dp"
             android:layout_height="0dp"
             android:orientation="vertical"
             app:layout_constraintGuide_percent="0.6" />
 
-    </android.support.constraint.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
 
-    <android.support.constraint.Guideline
+    <androidx.constraintlayout.widget.Guideline
         android:id="@+id/guideline"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:orientation="vertical"
         app:layout_constraintGuide_begin="20dp" />
 
-</android.support.constraint.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -3,7 +3,7 @@ package com.dstworks.poc.flexibleschedule2;
 import android.app.Activity;
 import android.app.PendingIntent;
 import android.content.Intent;
-import android.support.v4.content.ContextCompat;
+import androidx.core.content.ContextCompat;
 import android.view.View;
 import android.widget.TextView;
 
